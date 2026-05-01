@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    overflow-x: hidden;
+}
+
+.logo{
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+    
+}
+
+ul, li{
+    list-style-type: none;
+    
+}
+
+a,a:hover{
+    text-decoration: none;
+}
+
+nav h1{
+    font-size: 20px;
+    text-transform: capitalize;
+
+}
+
+nav .container{
+    box-shadow: 3px 4px 30px grey;
+    padding: 30px;
+}
+
+nav .container a{
+    color: black;
+}
+
+.contact_form{
+    box-shadow: 3px 4px 44px grey;
+    padding: 40px;
+}
+
+
+.banner{
+    position: relative;
+}
+
+.banner img{
+    width: 600px;
+    height: 500px;
+    object-fit: cover;
+}
+
+.banner  .content{
+    color: greenyellow;
+    position: absolute;
+    top: 50%;
+    left: 12%;
+    transform: translateX(150px);
+    width: 560px;
+   
+}
+
+.banner  .content p{
+    color: white;
+    font-size: 20px;
+}

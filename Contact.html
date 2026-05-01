@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="">
+    
+      <header>
+        <nav>
+            <div class="container d-flex justify-content-between align-items-center mx-auto ">
+                <div class="d-flex align-items-center">
+                      <img class="logo" src="./img/image_727b06f4.png" alt="">
+                      <h1>The plant</h1>
+                </div>
+                <div>
+                    <ul class="d-flex">
+                        <li><a class="d-inline-block p-3" href="Home.html">Home</a></li>
+                        <li><a class="d-inline-block p-3" href="About.html">About</a></li>
+                        <li><a class="d-inline-block p-3" href="Contact.html">Contact</a></li>
+                        <li><a class="d-inline-block p-3" href="product.html">Product</a></li>
+                    </ul>
+                </div>
+                
+
+            </div>
+        </nav>
+     </header>
+     <main class="">
+          <div class="container mx-auto">
+             <form onsubmit="handleSubmit()" class="contact_form w-100 bg-danger" action="">
+             <div class="mb-3">
+            <label for="exampleFormControlInput1" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+            </div>
+            <div class="mb-3">
+            <label for="exampleFormControlTextarea1" class="form-label">Message Us</label>
+            <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+            </div>
+            <div>
+                <input class="w-100 p-3 bg-success text-light font-monospace" type="submit" value="Submit">
+            </div>
+           </form>
+          </div>
+     </main>
+     <footer class="">
+        <div class="container bg-success d-flex justify-content-between">
+            <div class="d-flex gap-3 align-items-center">
+                
+                <img class="logo" src="./img/image_727b06f4.png" alt="">
+                <h1>The plant</h1>
+            </div>
+            <div>
+                 <ul class="">
+                        <li><a class="d-inline-block text-light p-3" href="Home.html">Home</a></li>
+                        <li><a class="d-inline-block text-light p-3" href="About.html">About</a></li>
+                        <li><a class="d-inline-block text-light p-3" href="Contact.html">Contact</a></li>
+                        <li><a class="d-inline-block text-light p-3" href="product.html">Product</a></li>
+                    </ul>
+            </div>
+
+        </div>
+     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="./app.js"></script>
+</body>
+</html>
